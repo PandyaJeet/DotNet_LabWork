@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\24BCA095\\MAster_app\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B8A1E5DA-C75E-447B-99BC-0CD5F73BFD86}|MAster_app\\Master_app.csproj|d:\\24bca095\\master_app\\master_app\\site1.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{B8A1E5DA-C75E-447B-99BC-0CD5F73BFD86}|MAster_app\\Master_app.csproj|solutionrelative:master_app\\site1.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8A1E5DA-C75E-447B-99BC-0CD5F73BFD86}|MAster_app\\Master_app.csproj|d:\\24bca095\\master_app\\master_app\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B8A1E5DA-C75E-447B-99BC-0CD5F73BFD86}|MAster_app\\Master_app.csproj|solutionrelative:master_app\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8A1E5DA-C75E-447B-99BC-0CD5F73BFD86}|MAster_app\\Master_app.csproj|d:\\24bca095\\master_app\\master_app\\site1.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8A1E5DA-C75E-447B-99BC-0CD5F73BFD86}|MAster_app\\Master_app.csproj|solutionrelative:master_app\\site1.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8A1E5DA-C75E-447B-99BC-0CD5F73BFD86}|MAster_app\\Master_app.csproj|d:\\24bca095\\master_app\\master_app\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{B8A1E5DA-C75E-447B-99BC-0CD5F73BFD86}|MAster_app\\Master_app.csproj|solutionrelative:master_app\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8A1E5DA-C75E-447B-99BC-0CD5F73BFD86}|MAster_app\\Master_app.csproj|d:\\24bca095\\master_app\\master_app\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8A1E5DA-C75E-447B-99BC-0CD5F73BFD86}|MAster_app\\Master_app.csproj|solutionrelative:master_app\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "About.aspx",
+              "DocumentMoniker": "D:\\24BCA095\\MAster_app\\MAster_app\\About.aspx",
+              "RelativeDocumentMoniker": "MAster_app\\About.aspx",
+              "ToolTip": "D:\\24BCA095\\MAster_app\\MAster_app\\About.aspx",
+              "RelativeToolTip": "MAster_app\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-20T08:52:41.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.aspx.cs",
+              "DocumentMoniker": "D:\\24BCA095\\MAster_app\\MAster_app\\Home.aspx.cs",
+              "RelativeDocumentMoniker": "MAster_app\\Home.aspx.cs",
+              "ToolTip": "D:\\24BCA095\\MAster_app\\MAster_app\\Home.aspx.cs",
+              "RelativeToolTip": "MAster_app\\Home.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T08:51:45.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Home.aspx",
+              "DocumentMoniker": "D:\\24BCA095\\MAster_app\\MAster_app\\Home.aspx",
+              "RelativeDocumentMoniker": "MAster_app\\Home.aspx",
+              "ToolTip": "D:\\24BCA095\\MAster_app\\MAster_app\\Home.aspx",
+              "RelativeToolTip": "MAster_app\\Home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-20T08:50:48.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Site1.Master.cs",
+              "DocumentMoniker": "D:\\24BCA095\\MAster_app\\MAster_app\\Site1.Master.cs",
+              "RelativeDocumentMoniker": "MAster_app\\Site1.Master.cs",
+              "ToolTip": "D:\\24BCA095\\MAster_app\\MAster_app\\Site1.Master.cs",
+              "RelativeToolTip": "MAster_app\\Site1.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T08:48:27.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Site1.Master",
+              "DocumentMoniker": "D:\\24BCA095\\MAster_app\\MAster_app\\Site1.Master",
+              "RelativeDocumentMoniker": "MAster_app\\Site1.Master",
+              "ToolTip": "D:\\24BCA095\\MAster_app\\MAster_app\\Site1.Master",
+              "RelativeToolTip": "MAster_app\\Site1.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-13T10:07:47.506Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

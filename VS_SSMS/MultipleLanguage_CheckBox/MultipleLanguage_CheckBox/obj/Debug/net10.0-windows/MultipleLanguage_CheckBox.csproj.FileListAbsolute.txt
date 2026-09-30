@@ -1,0 +1,16 @@
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\bin\Debug\net10.0-windows\MultipleLanguage_CheckBox.exe
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\bin\Debug\net10.0-windows\MultipleLanguage_CheckBox.deps.json
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\bin\Debug\net10.0-windows\MultipleLanguage_CheckBox.runtimeconfig.json
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\bin\Debug\net10.0-windows\MultipleLanguage_CheckBox.dll
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\bin\Debug\net10.0-windows\MultipleLanguage_CheckBox.pdb
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\obj\Debug\net10.0-windows\MultipleLanguage_CheckBox.Form1.resources
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\obj\Debug\net10.0-windows\MultipleLanguage_CheckBox.csproj.GenerateResource.cache
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\obj\Debug\net10.0-windows\MultipleLanguage_CheckBox.GeneratedMSBuildEditorConfig.editorconfig
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\obj\Debug\net10.0-windows\MultipleLanguage_CheckBox.AssemblyInfoInputs.cache
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\obj\Debug\net10.0-windows\MultipleLanguage_CheckBox.AssemblyInfo.cs
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\obj\Debug\net10.0-windows\MultipleLanguage_CheckBox.csproj.CoreCompileInputs.cache
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\obj\Debug\net10.0-windows\MultipleLanguage_CheckBox.dll
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\obj\Debug\net10.0-windows\refint\MultipleLanguage_CheckBox.dll
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\obj\Debug\net10.0-windows\MultipleLanguage_CheckBox.pdb
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\obj\Debug\net10.0-windows\MultipleLanguage_CheckBox.genruntimeconfig.cache
+D:\24BCA095\MultipleLanguage_CheckBox\MultipleLanguage_CheckBox\obj\Debug\net10.0-windows\ref\MultipleLanguage_CheckBox.dll

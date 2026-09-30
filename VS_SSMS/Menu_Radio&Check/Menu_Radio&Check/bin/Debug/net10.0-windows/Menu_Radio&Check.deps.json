@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Menu_Radio&Check/1.0.0": {
+        "runtime": {
+          "Menu_Radio&Check.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Menu_Radio&Check/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

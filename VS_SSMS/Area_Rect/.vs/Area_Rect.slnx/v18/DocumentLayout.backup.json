@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\24BCA095\\Area_Rect\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA9DB8D-A61C-48AA-853F-87CDE0DC6410}|Area_Rect\\Area_Rect.csproj|d:\\24bca095\\area_rect\\area_rect\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA9DB8D-A61C-48AA-853F-87CDE0DC6410}|Area_Rect\\Area_Rect.csproj|solutionrelative:area_rect\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA9DB8D-A61C-48AA-853F-87CDE0DC6410}|Area_Rect\\Area_Rect.csproj|d:\\24bca095\\area_rect\\area_rect\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DEA9DB8D-A61C-48AA-853F-87CDE0DC6410}|Area_Rect\\Area_Rect.csproj|solutionrelative:area_rect\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\24BCA095\\Area_Rect\\Area_Rect\\Form1.cs",
+              "RelativeDocumentMoniker": "Area_Rect\\Form1.cs",
+              "ToolTip": "D:\\24BCA095\\Area_Rect\\Area_Rect\\Form1.cs",
+              "RelativeToolTip": "Area_Rect\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T03:55:06.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\24BCA095\\Area_Rect\\Area_Rect\\Form1.cs",
+              "RelativeDocumentMoniker": "Area_Rect\\Form1.cs",
+              "ToolTip": "D:\\24BCA095\\Area_Rect\\Area_Rect\\Form1.cs [Design]",
+              "RelativeToolTip": "Area_Rect\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T03:54:23.721Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

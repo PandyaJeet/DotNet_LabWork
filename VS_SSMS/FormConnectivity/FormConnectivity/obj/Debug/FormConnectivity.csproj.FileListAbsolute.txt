@@ -1,0 +1,11 @@
+D:\24BCA095\FormConnectivity\FormConnectivity\bin\Debug\FormConnectivity.exe.config
+D:\24BCA095\FormConnectivity\FormConnectivity\bin\Debug\FormConnectivity.exe
+D:\24BCA095\FormConnectivity\FormConnectivity\bin\Debug\FormConnectivity.pdb
+D:\24BCA095\FormConnectivity\FormConnectivity\obj\Debug\FormConnectivity.csproj.AssemblyReference.cache
+D:\24BCA095\FormConnectivity\FormConnectivity\obj\Debug\FormConnectivity.Form1.resources
+D:\24BCA095\FormConnectivity\FormConnectivity\obj\Debug\FormConnectivity.Form2.resources
+D:\24BCA095\FormConnectivity\FormConnectivity\obj\Debug\FormConnectivity.Properties.Resources.resources
+D:\24BCA095\FormConnectivity\FormConnectivity\obj\Debug\FormConnectivity.csproj.GenerateResource.cache
+D:\24BCA095\FormConnectivity\FormConnectivity\obj\Debug\FormConnectivity.csproj.CoreCompileInputs.cache
+D:\24BCA095\FormConnectivity\FormConnectivity\obj\Debug\FormConnectivity.exe
+D:\24BCA095\FormConnectivity\FormConnectivity\obj\Debug\FormConnectivity.pdb

@@ -1,0 +1,14 @@
+D:\24BCA095\Inheritance\Inheritance\obj\Debug\net10.0\Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+D:\24BCA095\Inheritance\Inheritance\obj\Debug\net10.0\Inheritance.AssemblyInfoInputs.cache
+D:\24BCA095\Inheritance\Inheritance\obj\Debug\net10.0\Inheritance.AssemblyInfo.cs
+D:\24BCA095\Inheritance\Inheritance\obj\Debug\net10.0\Inheritance.csproj.CoreCompileInputs.cache
+D:\24BCA095\Inheritance\Inheritance\bin\Debug\net10.0\Inheritance.exe
+D:\24BCA095\Inheritance\Inheritance\bin\Debug\net10.0\Inheritance.deps.json
+D:\24BCA095\Inheritance\Inheritance\bin\Debug\net10.0\Inheritance.runtimeconfig.json
+D:\24BCA095\Inheritance\Inheritance\bin\Debug\net10.0\Inheritance.dll
+D:\24BCA095\Inheritance\Inheritance\bin\Debug\net10.0\Inheritance.pdb
+D:\24BCA095\Inheritance\Inheritance\obj\Debug\net10.0\Inheritance.dll
+D:\24BCA095\Inheritance\Inheritance\obj\Debug\net10.0\refint\Inheritance.dll
+D:\24BCA095\Inheritance\Inheritance\obj\Debug\net10.0\Inheritance.pdb
+D:\24BCA095\Inheritance\Inheritance\obj\Debug\net10.0\Inheritance.genruntimeconfig.cache
+D:\24BCA095\Inheritance\Inheritance\obj\Debug\net10.0\ref\Inheritance.dll

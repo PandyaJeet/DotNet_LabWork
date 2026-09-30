@@ -1,0 +1,16 @@
+D:\24BCA095\DateTimePicker\DateTimePicker\bin\Debug\net10.0-windows\DateTimePicker.exe
+D:\24BCA095\DateTimePicker\DateTimePicker\bin\Debug\net10.0-windows\DateTimePicker.deps.json
+D:\24BCA095\DateTimePicker\DateTimePicker\bin\Debug\net10.0-windows\DateTimePicker.runtimeconfig.json
+D:\24BCA095\DateTimePicker\DateTimePicker\bin\Debug\net10.0-windows\DateTimePicker.dll
+D:\24BCA095\DateTimePicker\DateTimePicker\bin\Debug\net10.0-windows\DateTimePicker.pdb
+D:\24BCA095\DateTimePicker\DateTimePicker\obj\Debug\net10.0-windows\DateTimePicker.Form1.resources
+D:\24BCA095\DateTimePicker\DateTimePicker\obj\Debug\net10.0-windows\DateTimePicker.csproj.GenerateResource.cache
+D:\24BCA095\DateTimePicker\DateTimePicker\obj\Debug\net10.0-windows\DateTimePicker.GeneratedMSBuildEditorConfig.editorconfig
+D:\24BCA095\DateTimePicker\DateTimePicker\obj\Debug\net10.0-windows\DateTimePicker.AssemblyInfoInputs.cache
+D:\24BCA095\DateTimePicker\DateTimePicker\obj\Debug\net10.0-windows\DateTimePicker.AssemblyInfo.cs
+D:\24BCA095\DateTimePicker\DateTimePicker\obj\Debug\net10.0-windows\DateTimePicker.csproj.CoreCompileInputs.cache
+D:\24BCA095\DateTimePicker\DateTimePicker\obj\Debug\net10.0-windows\DateTimePicker.dll
+D:\24BCA095\DateTimePicker\DateTimePicker\obj\Debug\net10.0-windows\refint\DateTimePicker.dll
+D:\24BCA095\DateTimePicker\DateTimePicker\obj\Debug\net10.0-windows\DateTimePicker.pdb
+D:\24BCA095\DateTimePicker\DateTimePicker\obj\Debug\net10.0-windows\DateTimePicker.genruntimeconfig.cache
+D:\24BCA095\DateTimePicker\DateTimePicker\obj\Debug\net10.0-windows\ref\DateTimePicker.dll

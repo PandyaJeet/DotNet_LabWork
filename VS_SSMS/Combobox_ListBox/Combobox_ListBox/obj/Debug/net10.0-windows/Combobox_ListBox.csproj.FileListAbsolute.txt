@@ -1,0 +1,16 @@
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\bin\Debug\net10.0-windows\Combobox_ListBox.exe
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\bin\Debug\net10.0-windows\Combobox_ListBox.deps.json
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\bin\Debug\net10.0-windows\Combobox_ListBox.runtimeconfig.json
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\bin\Debug\net10.0-windows\Combobox_ListBox.dll
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\bin\Debug\net10.0-windows\Combobox_ListBox.pdb
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\obj\Debug\net10.0-windows\Combobox_ListBox.Form1.resources
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\obj\Debug\net10.0-windows\Combobox_ListBox.csproj.GenerateResource.cache
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\obj\Debug\net10.0-windows\Combobox_ListBox.GeneratedMSBuildEditorConfig.editorconfig
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\obj\Debug\net10.0-windows\Combobox_ListBox.AssemblyInfoInputs.cache
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\obj\Debug\net10.0-windows\Combobox_ListBox.AssemblyInfo.cs
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\obj\Debug\net10.0-windows\Combobox_ListBox.csproj.CoreCompileInputs.cache
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\obj\Debug\net10.0-windows\Combobox_ListBox.dll
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\obj\Debug\net10.0-windows\refint\Combobox_ListBox.dll
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\obj\Debug\net10.0-windows\Combobox_ListBox.pdb
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\obj\Debug\net10.0-windows\Combobox_ListBox.genruntimeconfig.cache
+D:\24BCA095\Combobox_ListBox\Combobox_ListBox\obj\Debug\net10.0-windows\ref\Combobox_ListBox.dll

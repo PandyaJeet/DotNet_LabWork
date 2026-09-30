@@ -1,0 +1,50 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\24BCA095\\Menu_Radio\u0026Check\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93724572-ABC8-48F0-8059-DBA77B196443}|Menu_Radio\u0026Check\\Menu_Radio\u0026Check.csproj|d:\\24bca095\\menu_radio\u0026check\\menu_radio\u0026check\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{93724572-ABC8-48F0-8059-DBA77B196443}|Menu_Radio\u0026Check\\Menu_Radio\u0026Check.csproj|solutionrelative:menu_radio\u0026check\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3125B26C-1A4A-474C-9C8F-CF76C166E839}|WinFormsApp1\\WinFormsApp1.csproj|D:\\24BCA095\\PA_Button\\WinFormsApp1\\winformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\24BCA095\\Menu_Radio\u0026Check\\Menu_Radio\u0026Check\\Form1.cs",
+              "RelativeDocumentMoniker": "Menu_Radio\u0026Check\\Form1.cs",
+              "ToolTip": "D:\\24BCA095\\Menu_Radio\u0026Check\\Menu_Radio\u0026Check\\Form1.cs [Design]",
+              "RelativeToolTip": "Menu_Radio\u0026Check\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T05:01:43.28Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\24BCA095\\PA_Button\\WinFormsApp1\\WinFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\PA_Button\\WinFormsApp1\\WinFormsApp1\\Form1.cs",
+              "ToolTip": "D:\\24BCA095\\PA_Button\\WinFormsApp1\\WinFormsApp1\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\PA_Button\\WinFormsApp1\\WinFormsApp1\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T03:52:12.664Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

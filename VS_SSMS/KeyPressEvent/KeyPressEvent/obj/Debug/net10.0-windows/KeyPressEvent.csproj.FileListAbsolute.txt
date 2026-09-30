@@ -1,0 +1,16 @@
+D:\24BCA095\KeyPressEvent\KeyPressEvent\bin\Debug\net10.0-windows\KeyPressEvent.exe
+D:\24BCA095\KeyPressEvent\KeyPressEvent\bin\Debug\net10.0-windows\KeyPressEvent.deps.json
+D:\24BCA095\KeyPressEvent\KeyPressEvent\bin\Debug\net10.0-windows\KeyPressEvent.runtimeconfig.json
+D:\24BCA095\KeyPressEvent\KeyPressEvent\bin\Debug\net10.0-windows\KeyPressEvent.dll
+D:\24BCA095\KeyPressEvent\KeyPressEvent\bin\Debug\net10.0-windows\KeyPressEvent.pdb
+D:\24BCA095\KeyPressEvent\KeyPressEvent\obj\Debug\net10.0-windows\KeyPressEvent.Form1.resources
+D:\24BCA095\KeyPressEvent\KeyPressEvent\obj\Debug\net10.0-windows\KeyPressEvent.csproj.GenerateResource.cache
+D:\24BCA095\KeyPressEvent\KeyPressEvent\obj\Debug\net10.0-windows\KeyPressEvent.GeneratedMSBuildEditorConfig.editorconfig
+D:\24BCA095\KeyPressEvent\KeyPressEvent\obj\Debug\net10.0-windows\KeyPressEvent.AssemblyInfoInputs.cache
+D:\24BCA095\KeyPressEvent\KeyPressEvent\obj\Debug\net10.0-windows\KeyPressEvent.AssemblyInfo.cs
+D:\24BCA095\KeyPressEvent\KeyPressEvent\obj\Debug\net10.0-windows\KeyPressEvent.csproj.CoreCompileInputs.cache
+D:\24BCA095\KeyPressEvent\KeyPressEvent\obj\Debug\net10.0-windows\KeyPressEvent.dll
+D:\24BCA095\KeyPressEvent\KeyPressEvent\obj\Debug\net10.0-windows\refint\KeyPressEvent.dll
+D:\24BCA095\KeyPressEvent\KeyPressEvent\obj\Debug\net10.0-windows\KeyPressEvent.pdb
+D:\24BCA095\KeyPressEvent\KeyPressEvent\obj\Debug\net10.0-windows\KeyPressEvent.genruntimeconfig.cache
+D:\24BCA095\KeyPressEvent\KeyPressEvent\obj\Debug\net10.0-windows\ref\KeyPressEvent.dll

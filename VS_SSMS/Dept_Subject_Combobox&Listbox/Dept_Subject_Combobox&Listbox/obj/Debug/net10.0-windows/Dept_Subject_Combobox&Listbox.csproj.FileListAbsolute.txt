@@ -1,0 +1,16 @@
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\bin\Debug\net10.0-windows\Dept_Subject_Combobox&Listbox.exe
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\bin\Debug\net10.0-windows\Dept_Subject_Combobox&Listbox.deps.json
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\bin\Debug\net10.0-windows\Dept_Subject_Combobox&Listbox.runtimeconfig.json
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\bin\Debug\net10.0-windows\Dept_Subject_Combobox&Listbox.dll
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\bin\Debug\net10.0-windows\Dept_Subject_Combobox&Listbox.pdb
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\obj\Debug\net10.0-windows\Dept_Subject_Combobox_Listbox.Form1.resources
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\obj\Debug\net10.0-windows\Dept_Subject_Combobox&Listbox.csproj.GenerateResource.cache
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\obj\Debug\net10.0-windows\Dept_Subject_Combobox&Listbox.GeneratedMSBuildEditorConfig.editorconfig
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\obj\Debug\net10.0-windows\Dept_Subject_Combobox&Listbox.AssemblyInfoInputs.cache
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\obj\Debug\net10.0-windows\Dept_Subject_Combobox&Listbox.AssemblyInfo.cs
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\obj\Debug\net10.0-windows\Dept_Subject_Combobox&Listbox.csproj.CoreCompileInputs.cache
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\obj\Debug\net10.0-windows\Dept_Subject_Combobox&Listbox.dll
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\obj\Debug\net10.0-windows\refint\Dept_Subject_Combobox&Listbox.dll
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\obj\Debug\net10.0-windows\Dept_Subject_Combobox&Listbox.pdb
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\obj\Debug\net10.0-windows\Dept_Subject_Combobox&Listbox.genruntimeconfig.cache
+D:\24BCA095\Dept_Subject_Combobox&Listbox\Dept_Subject_Combobox&Listbox\obj\Debug\net10.0-windows\ref\Dept_Subject_Combobox&Listbox.dll

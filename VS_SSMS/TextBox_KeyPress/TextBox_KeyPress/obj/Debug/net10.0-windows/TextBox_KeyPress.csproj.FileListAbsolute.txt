@@ -1,0 +1,16 @@
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\bin\Debug\net10.0-windows\TextBox_KeyPress.exe
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\bin\Debug\net10.0-windows\TextBox_KeyPress.deps.json
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\bin\Debug\net10.0-windows\TextBox_KeyPress.runtimeconfig.json
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\bin\Debug\net10.0-windows\TextBox_KeyPress.dll
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\bin\Debug\net10.0-windows\TextBox_KeyPress.pdb
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\obj\Debug\net10.0-windows\TextBox_KeyPress.Form1.resources
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\obj\Debug\net10.0-windows\TextBox_KeyPress.csproj.GenerateResource.cache
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\obj\Debug\net10.0-windows\TextBox_KeyPress.GeneratedMSBuildEditorConfig.editorconfig
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\obj\Debug\net10.0-windows\TextBox_KeyPress.AssemblyInfoInputs.cache
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\obj\Debug\net10.0-windows\TextBox_KeyPress.AssemblyInfo.cs
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\obj\Debug\net10.0-windows\TextBox_KeyPress.csproj.CoreCompileInputs.cache
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\obj\Debug\net10.0-windows\TextBox_KeyPress.dll
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\obj\Debug\net10.0-windows\refint\TextBox_KeyPress.dll
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\obj\Debug\net10.0-windows\TextBox_KeyPress.pdb
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\obj\Debug\net10.0-windows\TextBox_KeyPress.genruntimeconfig.cache
+D:\24BCA095\TextBox_KeyPress\TextBox_KeyPress\obj\Debug\net10.0-windows\ref\TextBox_KeyPress.dll

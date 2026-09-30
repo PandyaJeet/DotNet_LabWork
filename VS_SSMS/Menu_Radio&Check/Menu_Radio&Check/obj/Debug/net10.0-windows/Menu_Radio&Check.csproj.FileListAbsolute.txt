@@ -1,0 +1,16 @@
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\bin\Debug\net10.0-windows\Menu_Radio&Check.exe
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\bin\Debug\net10.0-windows\Menu_Radio&Check.deps.json
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\bin\Debug\net10.0-windows\Menu_Radio&Check.runtimeconfig.json
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\bin\Debug\net10.0-windows\Menu_Radio&Check.dll
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\bin\Debug\net10.0-windows\Menu_Radio&Check.pdb
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\obj\Debug\net10.0-windows\Menu_Radio_Check.Form1.resources
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\obj\Debug\net10.0-windows\Menu_Radio&Check.csproj.GenerateResource.cache
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\obj\Debug\net10.0-windows\Menu_Radio&Check.GeneratedMSBuildEditorConfig.editorconfig
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\obj\Debug\net10.0-windows\Menu_Radio&Check.AssemblyInfoInputs.cache
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\obj\Debug\net10.0-windows\Menu_Radio&Check.AssemblyInfo.cs
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\obj\Debug\net10.0-windows\Menu_Radio&Check.csproj.CoreCompileInputs.cache
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\obj\Debug\net10.0-windows\Menu_Radio&Check.dll
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\obj\Debug\net10.0-windows\refint\Menu_Radio&Check.dll
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\obj\Debug\net10.0-windows\Menu_Radio&Check.pdb
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\obj\Debug\net10.0-windows\Menu_Radio&Check.genruntimeconfig.cache
+D:\24BCA095\Menu_Radio&Check\Menu_Radio&Check\obj\Debug\net10.0-windows\ref\Menu_Radio&Check.dll

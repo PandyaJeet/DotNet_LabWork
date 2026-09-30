@@ -1,0 +1,14 @@
+D:\24BCA095\Overriding\Overriding\bin\Debug\net10.0\Overriding.exe
+D:\24BCA095\Overriding\Overriding\bin\Debug\net10.0\Overriding.deps.json
+D:\24BCA095\Overriding\Overriding\bin\Debug\net10.0\Overriding.runtimeconfig.json
+D:\24BCA095\Overriding\Overriding\bin\Debug\net10.0\Overriding.dll
+D:\24BCA095\Overriding\Overriding\bin\Debug\net10.0\Overriding.pdb
+D:\24BCA095\Overriding\Overriding\obj\Debug\net10.0\Overriding.GeneratedMSBuildEditorConfig.editorconfig
+D:\24BCA095\Overriding\Overriding\obj\Debug\net10.0\Overriding.AssemblyInfoInputs.cache
+D:\24BCA095\Overriding\Overriding\obj\Debug\net10.0\Overriding.AssemblyInfo.cs
+D:\24BCA095\Overriding\Overriding\obj\Debug\net10.0\Overriding.csproj.CoreCompileInputs.cache
+D:\24BCA095\Overriding\Overriding\obj\Debug\net10.0\Overriding.dll
+D:\24BCA095\Overriding\Overriding\obj\Debug\net10.0\refint\Overriding.dll
+D:\24BCA095\Overriding\Overriding\obj\Debug\net10.0\Overriding.pdb
+D:\24BCA095\Overriding\Overriding\obj\Debug\net10.0\Overriding.genruntimeconfig.cache
+D:\24BCA095\Overriding\Overriding\obj\Debug\net10.0\ref\Overriding.dll

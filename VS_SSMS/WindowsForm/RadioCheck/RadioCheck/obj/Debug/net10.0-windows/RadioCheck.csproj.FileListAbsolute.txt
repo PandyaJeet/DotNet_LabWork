@@ -1,0 +1,16 @@
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\bin\Debug\net10.0-windows\RadioCheck.exe
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\bin\Debug\net10.0-windows\RadioCheck.deps.json
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\bin\Debug\net10.0-windows\RadioCheck.runtimeconfig.json
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\bin\Debug\net10.0-windows\RadioCheck.dll
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\bin\Debug\net10.0-windows\RadioCheck.pdb
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\obj\Debug\net10.0-windows\RadioCheck.Form1.resources
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\obj\Debug\net10.0-windows\RadioCheck.csproj.GenerateResource.cache
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\obj\Debug\net10.0-windows\RadioCheck.GeneratedMSBuildEditorConfig.editorconfig
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\obj\Debug\net10.0-windows\RadioCheck.AssemblyInfoInputs.cache
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\obj\Debug\net10.0-windows\RadioCheck.AssemblyInfo.cs
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\obj\Debug\net10.0-windows\RadioCheck.csproj.CoreCompileInputs.cache
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\obj\Debug\net10.0-windows\RadioCheck.dll
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\obj\Debug\net10.0-windows\refint\RadioCheck.dll
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\obj\Debug\net10.0-windows\RadioCheck.pdb
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\obj\Debug\net10.0-windows\RadioCheck.genruntimeconfig.cache
+D:\24BCA095\WindowsForm\RadioCheck\RadioCheck\obj\Debug\net10.0-windows\ref\RadioCheck.dll

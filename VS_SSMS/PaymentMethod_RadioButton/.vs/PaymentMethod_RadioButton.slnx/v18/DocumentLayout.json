@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\24BCA095\\PaymentMethod_RadioButton\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE4C49D-BA94-46FB-80BE-E0B905ADC4F2}|PaymentMethod_RadioButton\\PaymentMethod_RadioButton.csproj|d:\\24bca095\\paymentmethod_radiobutton\\paymentmethod_radiobutton\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE4C49D-BA94-46FB-80BE-E0B905ADC4F2}|PaymentMethod_RadioButton\\PaymentMethod_RadioButton.csproj|solutionrelative:paymentmethod_radiobutton\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE4C49D-BA94-46FB-80BE-E0B905ADC4F2}|PaymentMethod_RadioButton\\PaymentMethod_RadioButton.csproj|d:\\24bca095\\paymentmethod_radiobutton\\paymentmethod_radiobutton\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0EE4C49D-BA94-46FB-80BE-E0B905ADC4F2}|PaymentMethod_RadioButton\\PaymentMethod_RadioButton.csproj|solutionrelative:paymentmethod_radiobutton\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\24BCA095\\PaymentMethod_RadioButton\\PaymentMethod_RadioButton\\Form1.cs",
+              "RelativeDocumentMoniker": "PaymentMethod_RadioButton\\Form1.cs",
+              "ToolTip": "D:\\24BCA095\\PaymentMethod_RadioButton\\PaymentMethod_RadioButton\\Form1.cs",
+              "RelativeToolTip": "PaymentMethod_RadioButton\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T04:15:17.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\24BCA095\\PaymentMethod_RadioButton\\PaymentMethod_RadioButton\\Form1.cs",
+              "RelativeDocumentMoniker": "PaymentMethod_RadioButton\\Form1.cs",
+              "ToolTip": "D:\\24BCA095\\PaymentMethod_RadioButton\\PaymentMethod_RadioButton\\Form1.cs [Design]",
+              "RelativeToolTip": "PaymentMethod_RadioButton\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T04:11:36.546Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

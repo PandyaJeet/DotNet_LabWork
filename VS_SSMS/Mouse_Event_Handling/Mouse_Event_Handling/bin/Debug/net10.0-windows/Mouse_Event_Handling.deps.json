@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Mouse_Event_Handling/1.0.0": {
+        "runtime": {
+          "Mouse_Event_Handling.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Mouse_Event_Handling/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

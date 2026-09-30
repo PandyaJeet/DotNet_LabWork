@@ -1,0 +1,16 @@
+D:\24BCA095\Area_Rect\Area_Rect\bin\Debug\net10.0-windows\Area_Rect.exe
+D:\24BCA095\Area_Rect\Area_Rect\bin\Debug\net10.0-windows\Area_Rect.deps.json
+D:\24BCA095\Area_Rect\Area_Rect\bin\Debug\net10.0-windows\Area_Rect.runtimeconfig.json
+D:\24BCA095\Area_Rect\Area_Rect\bin\Debug\net10.0-windows\Area_Rect.dll
+D:\24BCA095\Area_Rect\Area_Rect\bin\Debug\net10.0-windows\Area_Rect.pdb
+D:\24BCA095\Area_Rect\Area_Rect\obj\Debug\net10.0-windows\Area_Rect.Form1.resources
+D:\24BCA095\Area_Rect\Area_Rect\obj\Debug\net10.0-windows\Area_Rect.csproj.GenerateResource.cache
+D:\24BCA095\Area_Rect\Area_Rect\obj\Debug\net10.0-windows\Area_Rect.GeneratedMSBuildEditorConfig.editorconfig
+D:\24BCA095\Area_Rect\Area_Rect\obj\Debug\net10.0-windows\Area_Rect.AssemblyInfoInputs.cache
+D:\24BCA095\Area_Rect\Area_Rect\obj\Debug\net10.0-windows\Area_Rect.AssemblyInfo.cs
+D:\24BCA095\Area_Rect\Area_Rect\obj\Debug\net10.0-windows\Area_Rect.csproj.CoreCompileInputs.cache
+D:\24BCA095\Area_Rect\Area_Rect\obj\Debug\net10.0-windows\Area_Rect.dll
+D:\24BCA095\Area_Rect\Area_Rect\obj\Debug\net10.0-windows\refint\Area_Rect.dll
+D:\24BCA095\Area_Rect\Area_Rect\obj\Debug\net10.0-windows\Area_Rect.pdb
+D:\24BCA095\Area_Rect\Area_Rect\obj\Debug\net10.0-windows\Area_Rect.genruntimeconfig.cache
+D:\24BCA095\Area_Rect\Area_Rect\obj\Debug\net10.0-windows\ref\Area_Rect.dll
